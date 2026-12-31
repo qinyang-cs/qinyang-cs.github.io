@@ -99,8 +99,7 @@ We are hiring! Looking for talented interns and full-time researchers. If you ar
 - *2022.10*, PhD student Innovation Scholarship.
 
 # 🙋 Services
-- 2027: CVPR
-- 2026: AAAI, ICLR, CVPR, ICML, IJCAI, ACM MM, NeurIPS
-- 2025: AAAI, ICLR, CVPR, ICML, IJCAI, ACM MM, ACL, WACV, AISTATS, NeurIPS
+- 2027: AAAI, CVPR, ICLR, ICML
+- 2026: AAAI, ICLR, CVPR, ICML, IJCAI, ACM MM, NeurIPS 
 - *Conference Reviewer*: NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, ACMMM, IJCAI, AAAI, ACL, etc.
 - *Journal Reviewer*: TPAMI, TIP, TMM, TNNLS, TVCJ, PR, TOIS, etc.
